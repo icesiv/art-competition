@@ -266,14 +266,6 @@
                         <label class="block text-gray-700 font-semibold mb-2" for="another_phone">বিকল্প মোবাইল (ঐচ্ছিক)</label>
                         <input type="tel" id="another_phone" name="another_phone" pattern="[0-9]{11}" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors" placeholder="01xxxxxxxxx">
                     </div>
-
-                     <!-- Special Needs -->
-                     <div class="md:col-span-2">
-                        <label class="flex items-center space-x-3 p-3 border border-gray-200 rounded-lg cursor-pointer hover:bg-gray-50">
-                            <input type="checkbox" name="special_needs" value="1" class="w-5 h-5 text-primary rounded focus:ring-primary border-gray-300">
-                            <span class="text-gray-700 font-medium">বিশেষ চাহিদা সম্পন্ন (Special Needs)</span>
-                        </label>
-                    </div>
                 </div>
 
                 <div class="mt-8 flex justify-end gap-3">
