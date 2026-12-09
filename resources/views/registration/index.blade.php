@@ -170,8 +170,6 @@
                                 শ্রেণি</option>
                             <option value="নবম শ্রেণি" {{ old('grade') == 'নবম শ্রেণি' ? 'selected' : '' }}>নবম শ্রেণি
                             </option>
-                            <option value="দশম শ্রেণি" {{ old('grade') == 'দশম শ্রেণি' ? 'selected' : '' }}>দশম শ্রেণি
-                            </option>
                         </select>
 
                         <!-- Custom Arrow -->
