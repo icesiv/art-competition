@@ -111,7 +111,7 @@ public function store(Request $request)
             "Parent: {$registration->parents_name}\n";
 
 $qrCode = base64_encode(
-    QrCode::format('png')
+    QrCode::format('svg')
         ->encoding('UTF-8')
         ->size(200)
         ->errorCorrection('H')

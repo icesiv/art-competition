@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="/assets/art-logo-new.png" type="image/png">
+    <link rel="icon" href="/assets/story-logo.jpg" type="image/jpeg">
     <title>প্রবেশপত্র - {{ $registration->registration_id }}</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
@@ -183,10 +183,10 @@
 
         <!-- Header -->
         <div class="header">
-            <img width="160px" src="/assets/art-logo-new.png" alt="Logo">
+            <img width="160px" src="/assets/story-logo.jpg" alt="Logo">
             <div>
-                <h1>বসুন্ধরা পাবলিক স্কুল এন্ড কলেজ<br>ছবি আঁকা প্রতিযোগিতা</h1>
-                <p>বিষয়: মুক্তিযুদ্ধ ও জুলাই গণ-অভ্যুত্থান</p>
+                <h1>বসুন্ধরা পাবলিক স্কুল এন্ড কলেজ<br>মুক্তিযুদ্ধের গল্প লিখা প্রতিযোগিতা</h1>
+                <p>বিষয়: মুক্তিযুদ্ধ</p>
             </div>
             <img width="100px" src="/assets/bpsc-logo.png" alt="Logo">
         </div>
@@ -235,9 +235,9 @@
 
                     @if ($registration->special_needs)
                         <tr>
-                            <td class="label" colspan="2" 
+                            <td class="label" colspan="2"
                             style="
-                            color: #b40059; 
+                            color: #b40059;
                             font-weight:bold;
                             font-size: 18px;
                             ">
@@ -251,7 +251,7 @@
             </div>
             <div class="qr-box">
                 <strong>স্ক্যান করে যাচাই করুন</strong>
-                <img src="data:image/png;base64,{{ $qrCode }}" alt="QR Code">
+                <img src="data:image/svg+xml;base64,{{ $qrCode }}" alt="QR Code">
             </div>
         </div>
 

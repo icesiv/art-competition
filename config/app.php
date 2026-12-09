@@ -15,6 +15,8 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
+    'registration_open' => (bool) env('REGISTRATION_OPEN', false),
+
     /*
     |--------------------------------------------------------------------------
     | Application Environment
