@@ -43,7 +43,7 @@
                 <a href="{{ route('registration.index') }}"
                     class="flex items-center space-x-2 text-primary hover:text-secondary transition-colors">
                     <span class="text-3xl"><img height="30px" width="30px" src="assets/story-logo.jpg"></span>
-                    <span class="text-xl font-bold hidden  sm:block">এসো নিজ হাতে মুক্তিযুদ্ধের গল্প লিখ</span>
+                    <span class="text-xl font-bold hidden  sm:block">এসো নিজ হাতে মুক্তিযুদ্ধের গল্প লিখি</span>
                     <span class="text-xl font-bold sm:hidden">Home</span>
                 </a>
 
