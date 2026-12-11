@@ -76,36 +76,35 @@
 
     @if (config('app.registration_open'))
     <!-- Registration Form Card -->
-    <div class="bg-white rounded-2xl shadow-2xl p-8 mb-8">
-        <div
-            class="w-full flex flex-col md:flex-row items-center justify-between mb-4 gap-4 md:gap-0 border-b-2 border-primary pb-3">
-
-            <!-- Mobile: Logos together -->
-            <div class="flex md:hidden w-full justify-between items-center">
-                <img src="assets/story-logo.jpg" class="w-20 h-auto" alt="Art Logo">
-                <img src="assets/bpsc-logo.png" class="w-16 h-auto" alt="BPSC Logo">
+    <div id="register" class="bg-white rounded-2xl shadow-2xl overflow-hidden mb-8">
+        <div class="h-2 bg-brand-green"></div>
+        <div class="px-4 md:px-8 pt-5 pb-4 border-b-2 border-gray-100">
+            <!-- Mobile: logos in a row above the title -->
+            <div class="flex md:hidden justify-between items-center mb-3">
+                <img src="assets/story-logo.jpg" class="w-16 h-auto" alt="Story Logo">
+                <img src="assets/bpsc-logo.png" class="w-14 h-auto" alt="BPSC Logo">
             </div>
-
-
-            <!-- Desktop: Left Logo -->
-            <img src="assets/story-logo.jpg" class="hidden md:block w-32 h-auto" alt="Art Logo">
-
-            <!-- Title -->
-            <div class="text-center md:mx-4">
-                <h1 class="text-2xl md:text-4xl font-bold text-primary leading-snug md:leading-[2.8rem]">
-                    বসুন্ধরা পাবলিক স্কুল এন্ড কলেজ<br />
-                    মুক্তিযুদ্ধের গল্প লিখা প্রতিযোগিতা ২০২৬
-
-                </h1>
+            <div class="flex items-center gap-6">
+                <img src="assets/story-logo.jpg" class="hidden md:block w-24 h-auto flex-shrink-0" alt="Story Logo">
+                {{-- Font sizes scale with this box's width so the school name always fits on one line --}}
+                <div class="flex-1 min-w-0 text-center" style="container-type: inline-size;">
+                    <h1 class="font-bold text-gray-900 leading-snug whitespace-nowrap"
+                        style="font-size: 5.5vw; font-size: min(calc(100cqw / 13), 2.75rem);">
+                        বসুন্ধরা পাবলিক স্কুল এন্ড কলেজ
+                    </h1>
+                    <div class="inline-block mt-2 bg-brand-red text-white font-bold px-4 md:px-6 py-1.5 md:py-2 rounded-lg shadow-md leading-snug"
+                        style="font-size: 4vw; font-size: min(calc(100cqw / 17.5), 1.75rem);">
+                        মুক্তিযুদ্ধের গল্প প্রতিযোগিতা-২০২৬
+                    </div>
+                </div>
+                <img src="assets/bpsc-logo.png" class="hidden md:block w-20 h-auto flex-shrink-0" alt="BPSC Logo">
             </div>
-
-            <!-- Desktop: Right Logo -->
-            <img src="assets/bpsc-logo.png" class="hidden md:block w-24 h-auto" alt="BPSC Logo">
         </div>
+        <div class="p-6 md:p-8">
 
-        <h2
-            class="text-xl text-center text-cyan-50 font-bold rounded-lg bg-gradient-to-r from-transparent via-green-500 to-transparent mb-2 p-1">
-            প্রতিযোগীর তথ্য</h2>
+        <div class="text-center mb-4">
+            <h2 class="inline-block bg-brand-green text-white text-xl font-bold px-6 py-1.5 rounded-md shadow">প্রতিযোগীর তথ্য</h2>
+        </div>
 
 
         <form method="POST" action="{{ route('registration.store') }}" class="space-y-6">
@@ -117,7 +116,7 @@
                     শিক্ষার্থীর পূর্ণ নাম <span class="text-red-500">*</span>
                 </label>
                 <input type="text" id="name" name="name" value="{{ old('name') }}"
-                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors @error('name') border-red-500 @enderror"
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors @error('name') border-red-500 @enderror"
                     placeholder="শিক্ষার্থীর পূর্ণ নাম লিখুন" required>
                 @error('name')
                     <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
@@ -130,7 +129,7 @@
                     স্কুল / প্রতিষ্ঠানের নাম <span class="text-red-500">*</span>
                 </label>
                 <input type="text" id="school" name="school" value="{{ old('school') }}"
-                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors @error('school') border-red-500 @enderror"
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors @error('school') border-red-500 @enderror"
                     placeholder="শিক্ষা প্রতিষ্ঠানের পূর্ণ নাম লিখুন" required>
                 @error('school')
                     <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
@@ -149,7 +148,7 @@
                     <div class="relative">
                         <select id="grade" name="grade"
                             class="w-full px-4 py-1 pr-10 border-2 border-gray-200 rounded-lg appearance-none
-                       focus:border-primary focus:outline-none transition-colors leading-[2.2rem]
+                       focus:border-brand-green focus:outline-none transition-colors leading-[2.2rem]
                        @error('grade') border-red-500 @enderror"
                             required>
 
@@ -180,16 +179,16 @@
 
 
 
-            <h2
-                class="text-xl text-center text-cyan-50 font-bold rounded-lg bg-gradient-to-r from-transparent via-green-500 to-transparent mb-2 p-1">
-                অভিভাবকের তথ্য</h2>
+            <div class="text-center pt-2">
+                <h2 class="inline-block bg-brand-green text-white text-xl font-bold px-6 py-1.5 rounded-md shadow">অভিভাবকের তথ্য</h2>
+            </div>
             <!-- Parents Name -->
             <div>
                 <label for="parents_name" class="block text-gray-700 font-semibold mb-2">
                     অভিভাবকের নাম <span class="text-red-500">*</span>
                 </label>
                 <input type="text" id="parents_name" name="parents_name" value="{{ old('parents_name') }}"
-                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors @error('parents_name') border-red-500 @enderror"
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors @error('parents_name') border-red-500 @enderror"
                     placeholder="অভিভাবকের এর নাম লিখুন" required>
                 @error('parents_name')
                     <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
@@ -204,7 +203,7 @@
                     </label>
                     <input type="tel" id="parents_phone" name="parents_phone" pattern="[0-9]{11}"
                         value="{{ old('parents_phone') }}"
-                        class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors @error('parents_phone') border-red-500 @enderror"
+                        class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors @error('parents_phone') border-red-500 @enderror"
                         placeholder="01xxxxxxxxx" required
                         oninvalid="this.setCustomValidity('সঠিক ১১ সংখ্যার ফোন নম্বর লিখুন (০১XXXXXXXXX)')"
                         oninput="this.setCustomValidity('')">
@@ -219,7 +218,7 @@
                     </label>
                     <input type="tel" id="another_phone" name="another_phone" pattern="[0-9]{11}"
                         value="{{ old('another_phone') }}"
-                        class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors"
+                        class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors"
                         placeholder="01xxxxxxxxx"
                         oninvalid="this.setCustomValidity('সঠিক ১১ সংখ্যার ফোন নম্বর লিখুন (০১XXXXXXXXX)')"
                         oninput="this.setCustomValidity('')">
@@ -232,7 +231,7 @@
                     ইমেইল <span class="text-gray-500 font-normal text-sm">(ঐচ্ছিক)</span>
                 </label>
                 <input type="email" id="email" name="email" value="{{ old('email') }}"
-                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors"
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors"
                     placeholder="example@email.com">
             </div>
 
@@ -242,7 +241,7 @@
                     বাসার ঠিকানা <span class="text-red-500">*</span>
                 </label>
                 <textarea id="home_address" name="home_address" rows="3"
-                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors resize-none @error('home_address') border-red-500 @enderror"
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors resize-none @error('home_address') border-red-500 @enderror"
                     placeholder="সম্পূর্ণ ঠিকানা লিখুন (বাড়ি/গ্রাম, রোড, থানা, জেলা)" required>{{ old('home_address') }}</textarea>
                 @error('home_address')
                     <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
@@ -251,10 +250,11 @@
 
             <!-- Submit Button -->
             <button type="submit"
-                class="w-full bg-green-800 from-primary to-secondary text-white py-4 rounded-lg hover:shadow-xl transform hover:-translate-y-1 transition-all font-bold text-lg">
+                class="w-full bg-brand-green hover:bg-green-800 text-white py-4 rounded-lg hover:shadow-xl transform hover:-translate-y-1 transition-all font-bold text-lg">
                 রেজিস্ট্রেশন করুন
             </button>
         </form>
+        </div>
     </div>
 
     @else
@@ -281,10 +281,10 @@
                     <div class="flex gap-2">
                         <input type="tel" id="check_phone" name="phone" pattern="[0-9]{11}"
                             value="{{ request('phone') }}"
-                            class="flex-1 px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors"
+                            class="flex-1 px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-brand-green focus:outline-none transition-colors"
                             placeholder="01xxxxxxxxx" required>
                         <button type="submit"
-                            class="bg-primary hover:bg-green-700 text-white px-8 py-3 rounded-lg font-bold transition-colors shadow-lg">
+                            class="bg-brand-green hover:bg-green-800 text-white px-8 py-3 rounded-lg font-bold transition-colors shadow-lg">
                             খুঁজুন
                         </button>
                     </div>

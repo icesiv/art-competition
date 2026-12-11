@@ -25,7 +25,7 @@
             width: 800px;
             margin: 20px auto;
             padding: 20px;
-            border: 5px solid #ff4d6d;
+            border: 5px solid #E2231A;
             border-radius: 12px;
             position: relative;
             background: #fff;
@@ -63,9 +63,22 @@
         }
 
         .header h1 {
+            font-size: 36px;
+            color: #111;
+            margin: 0 0 6px;
+            white-space: nowrap;
+            line-height: 1.3;
+        }
+
+        .header .comp-title {
+            display: inline-block;
+            background: #E2231A;
+            color: #fff;
             font-size: 24px;
-            color: #b40059;
-            margin-bottom: 5px;
+            font-weight: bold;
+            padding: 4px 16px;
+            border-radius: 6px;
+            margin-bottom: 6px;
         }
 
         .header p {
@@ -75,7 +88,7 @@
         }
 
         .title {
-            background: #ff4d6d;
+            background: #E2231A;
             color: #fff;
             text-align: center;
             padding: 10px;
@@ -108,7 +121,7 @@
 
         .label {
             font-weight: bold;
-            color: #b40059;
+            color: #006A4E;
             width: 40%;
         }
 
@@ -129,9 +142,27 @@
         .qr-box img {
             width: 200px;
             height: 200px;
-            border: 2px solid #b40059;
+            border: 2px solid #006A4E;
             border-radius: 6px;
             padding: 5px;
+        }
+
+        .exam-info {
+            display: flex;
+            justify-content: space-around;
+            gap: 10px;
+            background: #f1f2f4;
+            border-left: 6px solid #006A4E;
+            border-radius: 6px;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .exam-info strong {
+            display: block;
+            color: #E2231A;
         }
 
         .rules-box {
@@ -148,7 +179,7 @@
             display: inline-block;
             margin: 20px auto;
             padding: 10px 20px;
-            background: #b40059;
+            background: #006A4E;
             color: #fff;
             border: none;
             border-radius: 6px;
@@ -185,13 +216,20 @@
         <div class="header">
             <img width="160px" src="/assets/story-logo.jpg" alt="Logo">
             <div>
-                <h1>বসুন্ধরা পাবলিক স্কুল এন্ড কলেজ<br>মুক্তিযুদ্ধের গল্প প্রতিযোগিতা-২০২৬</h1>
+                <h1>বসুন্ধরা পাবলিক স্কুল এন্ড কলেজ</h1>
+                <div class="comp-title">মুক্তিযুদ্ধের গল্প প্রতিযোগিতা-২০২৬</div>
                 <p>বিষয়: মহান মুক্তিযুদ্ধ ও মুক্তিযোদ্ধাদের বীরত্বগাথা।</p>
             </div>
             <img width="100px" src="/assets/bpsc-logo.png" alt="Logo">
         </div>
 
         <div class="title">প্রবেশপত্র</div>
+
+        <div class="exam-info">
+            <div><strong>তারিখ</strong>৩০ ডিসেম্বর ২০২৬</div>
+            <div><strong>সময়</strong>সকাল ৯:০০ মিনিট</div>
+            <div><strong>ভেন্যু</strong>বসুন্ধরা পাবলিক স্কুল এন্ড কলেজ</div>
+        </div>
 
         <div class="info-box">
             <div class="info-left">
@@ -237,7 +275,7 @@
                         <tr>
                             <td class="label" colspan="2"
                             style="
-                            color: #b40059;
+                            color: #006A4E;
                             font-weight:bold;
                             font-size: 18px;
                             ">
@@ -260,8 +298,8 @@
             <ul>
                 <li>প্রবেশপত্রটি অবশ্যই সাথে নিয়ে আসতে হবে।</li>
                 <li>নির্ধারিত সময়ের ৩০ মিনিট আগে উপস্থিত থাকতে হবে।</li>
-                <li>প্রতিযোগীদের রচনা লিখার কাগজ আয়োজকবৃন্দ সরবরাহ করবে।</li>
-                <li>শিক্ষার্থীদের স্কুল আইডি কার্ড সাথে আনতে হবে।</li>
+                <li>৭ থেকে ১৫ বছর বয়সীদের ৪০০ শব্দের মধ্যে গল্প লিখতে হবে; লিখার কাগজ আয়োজকবৃন্দ সরবরাহ করবে।</li>
+                <li>শিক্ষার্থীদের স্কুল পরিচয়পত্র কিংবা জন্ম সনদের কপি সাথে আনতে হবে।</li>
             </ul>
         </div>
 

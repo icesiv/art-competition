@@ -16,6 +16,7 @@
         body {
             font-family: "Tiro Bangla", serif;
 
+            background-color: #f1f2f4;
             background-image: url("assets/bg.png")
         }
     </style>
@@ -25,8 +26,12 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: '#FF0000',
-                        secondary: '#00FF00',
+                        primary: '#E2231A',
+                        secondary: '#006A4E',
+                        brand: {
+                            red: '#E2231A',
+                            green: '#006A4E',
+                        },
                     }
                 }
             }
@@ -36,13 +41,13 @@
 
 <body class="from-primary to-secondary min-h-screen">
     <!-- Navbar -->
-    <nav class="bg-white/95 backdrop-blur-md shadow-lg sticky top-0 z-50">
+    <nav class="bg-white/95 backdrop-blur-md shadow-lg sticky top-0 z-50 border-t-4 border-brand-green">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
                 <!-- Logo/Brand -->
                 <a href="{{ route('registration.index') }}"
-                    class="flex items-center space-x-2 text-primary hover:text-secondary transition-colors">
-                    <span class="text-3xl"><img height="30px" width="30px" src="assets/story-logo.jpg"></span>
+                    class="flex items-center space-x-2 text-brand-red hover:text-brand-green transition-colors">
+                    <span class="text-3xl"><img height="34" width="34" class="rounded-full ring-2 ring-brand-red" src="assets/story-logo.jpg"></span>
                     <span class="text-xl font-bold hidden  sm:block">মুক্তিযুদ্ধের গল্প এসো বলি ও লিখি</span>
                     <span class="text-xl font-bold sm:hidden">Home</span>
                 </a>
@@ -50,7 +55,7 @@
                 <!-- Desktop Menu -->
                 <div class="hidden md:flex items-center space-x-4">
                     <button onclick="openDownloadModal()"
-                        class="bg-green-500 text-white px-4 py-2 rounded-lg hover:shadow-lg transform hover:-translate-y-0.5 transition-all font-semibold">
+                        class="bg-brand-green text-white px-4 py-2 rounded-lg hover:shadow-lg transform hover:-translate-y-0.5 transition-all font-semibold">
                         প্রবেশপত্র
                     </button>
                 </div>
@@ -69,7 +74,7 @@
         <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
             <div class="px-4 py-3 space-y-2">
                 <button onclick="openDownloadModal()"
-                    class="w-full text-left bg-gradient-to-r from-green-500 to-teal-500 text-white px-4 py-2 rounded-lg hover:shadow-lg transition-all font-semibold">
+                    class="w-full text-left bg-brand-green text-white px-4 py-2 rounded-lg hover:shadow-lg transition-all font-semibold">
                     প্রবেশপত্র
                 </button>
             </div>
@@ -112,7 +117,7 @@
                 </div>
 
                 <button type="submit"
-                    class="w-full bg-gradient-to-r from-green-500 to-teal-500 text-white px-6 py-3 rounded-lg hover:shadow-lg transform hover:-translate-y-0.5 transition-all font-semibold text-lg">
+                    class="w-full bg-brand-green text-white px-6 py-3 rounded-lg hover:shadow-lg transform hover:-translate-y-0.5 transition-all font-semibold text-lg">
                     প্রবেশপত্র দেখুন
                 </button>
             </form>
@@ -123,6 +128,20 @@
     <div class="max-w-4xl mx-auto px-4 py-8">
         @yield('content')
     </div>
+
+    <!-- Footer -->
+    <footer class="bg-white/95 border-b-8 border-brand-red mt-4">
+        <div class="max-w-4xl mx-auto px-4 py-6 text-center space-y-2 text-gray-800">
+            <p class="font-bold md:text-lg">
+                যোগাযোগ নাম্বার:
+                <a href="tel:01346694907" class="hover:text-brand-red">০১৩৪৬ ৬৯৪৯০৭</a>,
+                <a href="tel:01761096375" class="hover:text-brand-red">০১৭৬১ ০৯৬৩৭৫</a>,
+                <a href="tel:01708730054" class="hover:text-brand-red">০১৭০৮ ৭৩০০৫৪</a>,
+                <a href="tel:01708731163" class="hover:text-brand-red">০১৭০৮ ৭৩১১৬৩</a>
+            </p>
+            <p class="text-gray-600">মিডিয়া পার্টনার: <strong class="text-gray-800">ইস্ট ওয়েস্ট মিডিয়া গ্রুপ পিএলসি</strong></p>
+        </div>
+    </footer>
 
     <script>
         function toggleMobileMenu() {
