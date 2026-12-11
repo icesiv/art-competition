@@ -36,7 +36,7 @@ class RegistrationsExport implements FromCollection, WithHeadings, WithMapping
         // ✅ Determine Category based on grade
         $grade = $registration->grade;
 
-        $category1 = ['৪ থেকে ৬ বছর: গল্প বলবে', 'তৃতীয় শ্রেণি', 'চতুর্থ শ্রেণি', 'পঞ্চম শ্রেণি', 'ষষ্ঠ শ্রেণি'];
+        $category1 = ['৪ বছর', '৫ বছর', '৬ বছর', '৪ থেকে ৬ বছর: গল্প বলবে', 'তৃতীয় শ্রেণি', 'চতুর্থ শ্রেণি', 'পঞ্চম শ্রেণি', 'ষষ্ঠ শ্রেণি'];
         $category = in_array($grade, $category1) ? 'ক্যাটাগরী-১' : 'ক্যাটাগরী-২';
 
         return [

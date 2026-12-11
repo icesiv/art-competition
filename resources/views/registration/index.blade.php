@@ -152,8 +152,19 @@
                        @error('grade') border-red-500 @enderror"
                             required>
 
-                            <option value="৪ থেকে ৬ বছর: গল্প বলবে" {{ old('grade') == '৪ থেকে ৬ বছর: গল্প বলবে' ? 'selected' : '' }}>৪ থেকে ৬ বছর: গল্প বলবে</option>
-                            <option value="৭ থেকে ১৫ বছর: গল্প লিখবে" {{ old('grade') == '৭ থেকে ১৫ বছর: গল্প লিখবে' ? 'selected' : '' }}>৭ থেকে ১৫ বছর: গল্প লিখবে</option>
+                            <option value="" disabled {{ old('grade') ? '' : 'selected' }}>বয়স নির্বাচন করুন</option>
+                            <option value="৪ বছর" {{ old('grade') == '৪ বছর' ? 'selected' : '' }}>৪ বছর</option>
+                            <option value="৫ বছর" {{ old('grade') == '৫ বছর' ? 'selected' : '' }}>৫ বছর</option>
+                            <option value="৬ বছর" {{ old('grade') == '৬ বছর' ? 'selected' : '' }}>৬ বছর</option>
+                            <option value="৭ বছর" {{ old('grade') == '৭ বছর' ? 'selected' : '' }}>৭ বছর</option>
+                            <option value="৮ বছর" {{ old('grade') == '৮ বছর' ? 'selected' : '' }}>৮ বছর</option>
+                            <option value="৯ বছর" {{ old('grade') == '৯ বছর' ? 'selected' : '' }}>৯ বছর</option>
+                            <option value="১০ বছর" {{ old('grade') == '১০ বছর' ? 'selected' : '' }}>১০ বছর</option>
+                            <option value="১১ বছর" {{ old('grade') == '১১ বছর' ? 'selected' : '' }}>১১ বছর</option>
+                            <option value="১২ বছর" {{ old('grade') == '১২ বছর' ? 'selected' : '' }}>১২ বছর</option>
+                            <option value="১৩ বছর" {{ old('grade') == '১৩ বছর' ? 'selected' : '' }}>১৩ বছর</option>
+                            <option value="১৪ বছর" {{ old('grade') == '১৪ বছর' ? 'selected' : '' }}>১৪ বছর</option>
+                            <option value="১৫ বছর" {{ old('grade') == '১৫ বছর' ? 'selected' : '' }}>১৫ বছর</option>
                         </select>
 
                         <!-- Custom Arrow -->
@@ -168,7 +179,7 @@
                     <!-- Category Display -->
                     <input type="text" id="grade_category"
                         class="w-full px-4 py-1 border-2 border-gray-200 rounded-lg bg-gray-100 text-gray-700"
-                        value="গল্প বলবে" placeholder="" disabled>
+                        value="" placeholder="বিভাগ" disabled>
 
                 </div>
 
@@ -339,11 +350,12 @@
 
     <!-- Script -->
     <script>
-        document.getElementById('grade').addEventListener('change', function() {
+        const gradeSelect = document.getElementById('grade');
+        if (gradeSelect) gradeSelect.addEventListener('change', function() {
             const value = this.value;
             const categoryField = document.getElementById('grade_category');
 
-            const cat1 = ["৪ থেকে ৬ বছর: গল্প বলবে"];
+            const cat1 = ["৪ বছর", "৫ বছর", "৬ বছর"];
 
             if (cat1.includes(value)) {
                 categoryField.value = "গল্প বলবে";
@@ -353,6 +365,7 @@
                 categoryField.value = "";
             }
         });
+        if (gradeSelect) gradeSelect.dispatchEvent(new Event('change'));
     </script>
 
     <style>

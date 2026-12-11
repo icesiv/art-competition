@@ -115,7 +115,7 @@
                                     <div class="font-medium text-gray-900 text-sm md:text-base">{{ $reg->name }}</div>
                                     <div class="text-xs text-gray-500 md:hidden">
                                         {{ $reg->grade }}
-                                        @if (in_array($reg->grade, ['৪ থেকে ৬ বছর: গল্প বলবে', 'ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
+                                        @if (in_array($reg->grade, ['৪ বছর', '৫ বছর', '৬ বছর', '৪ থেকে ৬ বছর: গল্প বলবে', 'ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
                                             [ ক্যাটাগরী - ১ ]
                                         @else
                                             [ ক্যাটাগরী - ২ ]
@@ -124,7 +124,7 @@
                                 </td>
                                 <td class="px-4 md:px-6 py-4 text-gray-600 text-sm hidden md:table-cell">
                                     {{ $reg->grade }}
-                                    @if (in_array($reg->grade, ['৪ থেকে ৬ বছর: গল্প বলবে', 'ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
+                                    @if (in_array($reg->grade, ['৪ বছর', '৫ বছর', '৬ বছর', '৪ থেকে ৬ বছর: গল্প বলবে', 'ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
                                         [ ক্যাটাগরী - ১ ]
                                     @else
                                         [ ক্যাটাগরী - ২ ]
@@ -218,17 +218,21 @@
 
                     <!-- Grade Selection -->
                     <div>
-                        <label class="block text-gray-700 font-semibold mb-2" for="grade">শ্রেণী <span class="text-red-500">*</span></label>
+                        <label class="block text-gray-700 font-semibold mb-2" for="grade">বয়স <span class="text-red-500">*</span></label>
                         <select id="grade" name="grade" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-colors" required>
                             <option value="">নির্বাচন করুন</option>
-                            <option value="তৃতীয় শ্রেণি">তৃতীয় শ্রেণি</option>
-                            <option value="চতুর্থ শ্রেণি">চতুর্থ শ্রেণি</option>
-                            <option value="পঞ্চম শ্রেণি">পঞ্চম শ্রেণি</option>
-                            <option value="ষষ্ঠ শ্রেণি">ষষ্ঠ শ্রেণি</option>
-                            <option value="সপ্তম শ্রেণি">সপ্তম শ্রেণি</option>
-                            <option value="অষ্টম শ্রেণি">অষ্টম শ্রেণি</option>
-                            <option value="নবম শ্রেণি">নবম শ্রেণি</option>
-                            <option value="দশম শ্রেণি">দশম শ্রেণি</option>
+                            <option value="৪ বছর">৪ বছর</option>
+                            <option value="৫ বছর">৫ বছর</option>
+                            <option value="৬ বছর">৬ বছর</option>
+                            <option value="৭ বছর">৭ বছর</option>
+                            <option value="৮ বছর">৮ বছর</option>
+                            <option value="৯ বছর">৯ বছর</option>
+                            <option value="১০ বছর">১০ বছর</option>
+                            <option value="১১ বছর">১১ বছর</option>
+                            <option value="১২ বছর">১২ বছর</option>
+                            <option value="১৩ বছর">১৩ বছর</option>
+                            <option value="১৪ বছর">১৪ বছর</option>
+                            <option value="১৫ বছর">১৫ বছর</option>
                         </select>
                     </div>
 
