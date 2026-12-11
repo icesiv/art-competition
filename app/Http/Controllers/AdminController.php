@@ -78,7 +78,7 @@ class AdminController extends Controller
         foreach ($registrations as $reg) {
                $grade = $reg->grade;
 
-        $category1 = ['তৃতীয় শ্রেণি', 'চতুর্থ শ্রেণি', 'পঞ্চম শ্রেণি', 'ষষ্ঠ শ্রেণি'];
+        $category1 = ['৪ থেকে ৬ বছর: গল্প বলবে', 'তৃতীয় শ্রেণি', 'চতুর্থ শ্রেণি', 'পঞ্চম শ্রেণি', 'ষষ্ঠ শ্রেণি'];
         $category = in_array($grade, $category1) ? 'ক্যাটাগরী-১' : 'ক্যাটাগরী-২';
 
             fputcsv($handle, [

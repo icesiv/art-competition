@@ -143,7 +143,7 @@
             <!-- Grade + Category -->
             <div>
                 <label class="block text-gray-700 font-semibold mb-2">
-                    শ্রেণী <span class="text-red-500">*</span>
+                    বয়স <span class="text-red-500">*</span>
                 </label>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3 relative">
@@ -156,20 +156,8 @@
                        @error('grade') border-red-500 @enderror"
                             required>
 
-                            <option value="তৃতীয় শ্রেণি" {{ old('grade') == 'তৃতীয় শ্রেণি' ? 'selected' : '' }}>তৃতীয়
-                                শ্রেণি</option>
-                            <option value="চতুর্থ শ্রেণি" {{ old('grade') == 'চতুর্থ শ্রেণি' ? 'selected' : '' }}>চতুর্থ
-                                শ্রেণি</option>
-                            <option value="পঞ্চম শ্রেণি" {{ old('grade') == 'পঞ্চম শ্রেণি' ? 'selected' : '' }}>পঞ্চম
-                                শ্রেণি</option>
-                            <option value="ষষ্ঠ শ্রেণি" {{ old('grade') == 'ষষ্ঠ শ্রেণি' ? 'selected' : '' }}>ষষ্ঠ শ্রেণি
-                            </option>
-                            <option value="সপ্তম শ্রেণি" {{ old('grade') == 'সপ্তম শ্রেণি' ? 'selected' : '' }}>সপ্তম
-                                শ্রেণি</option>
-                            <option value="অষ্টম শ্রেণি" {{ old('grade') == 'অষ্টম শ্রেণি' ? 'selected' : '' }}>অষ্টম
-                                শ্রেণি</option>
-                            <option value="নবম শ্রেণি" {{ old('grade') == 'নবম শ্রেণি' ? 'selected' : '' }}>নবম শ্রেণি
-                            </option>
+                            <option value="৪ থেকে ৬ বছর: গল্প বলবে" {{ old('grade') == '৪ থেকে ৬ বছর: গল্প বলবে' ? 'selected' : '' }}>৪ থেকে ৬ বছর: গল্প বলবে</option>
+                            <option value="৭ থেকে ১৫ বছর: গল্প লিখবে" {{ old('grade') == '৭ থেকে ১৫ বছর: গল্প লিখবে' ? 'selected' : '' }}>৭ থেকে ১৫ বছর: গল্প লিখবে</option>
                         </select>
 
                         <!-- Custom Arrow -->
@@ -184,7 +172,7 @@
                     <!-- Category Display -->
                     <input type="text" id="grade_category"
                         class="w-full px-4 py-1 border-2 border-gray-200 rounded-lg bg-gray-100 text-gray-700"
-                        value="ক্যাটাগরী-১" placeholder="ক্যাটাগরী-১" disabled>
+                        value="গল্প বলবে" placeholder="" disabled>
 
                 </div>
 
@@ -315,7 +303,7 @@
                             <thead>
                                 <tr class="bg-gray-50 border-b border-gray-200">
                                     <th class="px-4 py-3 text-gray-600 font-medium">নাম</th>
-                                    <th class="px-4 py-3 text-gray-600 font-medium">শ্রেণী</th>
+                                    <th class="px-4 py-3 text-gray-600 font-medium">বয়স</th>
                                     <th class="px-4 py-3 text-gray-600 font-medium">রেজিস্ট্রেশন আইডি</th>
                                     <th class="px-4 py-3 text-gray-600 font-medium text-right">অ্যাকশন</th>
                                 </tr>
@@ -358,12 +346,12 @@
             const value = this.value;
             const categoryField = document.getElementById('grade_category');
 
-            const cat1 = ["তৃতীয় শ্রেণি", "চতুর্থ শ্রেণি", "পঞ্চম শ্রেণি", "ষষ্ঠ শ্রেণি"];
+            const cat1 = ["৪ থেকে ৬ বছর: গল্প বলবে"];
 
             if (cat1.includes(value)) {
-                categoryField.value = "ক্যাটাগরী-১";
+                categoryField.value = "গল্প বলবে";
             } else if (value !== "") {
-                categoryField.value = "ক্যাটাগরী-২";
+                categoryField.value = "গল্প লিখবে";
             } else {
                 categoryField.value = "";
             }

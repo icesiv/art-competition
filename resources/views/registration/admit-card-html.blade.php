@@ -205,11 +205,11 @@
                         <td class="value">{{ $registration->name }}</td>
                     </tr>
                     <tr>
-                        <td class="label">শ্রেণী:</td>
+                        <td class="label">বয়স:</td>
                         <td class="value">
                             {{ $registration->grade }}
                             @php
-                                $cat1 = ['তৃতীয় শ্রেণি', 'চতুর্থ শ্রেণি', 'পঞ্চম শ্রেণি', 'ষষ্ঠ শ্রেণি'];
+                                $cat1 = ['৪ থেকে ৬ বছর: গল্প বলবে', 'তৃতীয় শ্রেণি', 'চতুর্থ শ্রেণি', 'পঞ্চম শ্রেণি', 'ষষ্ঠ শ্রেণি'];
                             @endphp
 
                             @if (in_array($registration->grade, $cat1))

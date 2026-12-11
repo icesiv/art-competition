@@ -115,7 +115,7 @@
                                     <div class="font-medium text-gray-900 text-sm md:text-base">{{ $reg->name }}</div>
                                     <div class="text-xs text-gray-500 md:hidden">
                                         {{ $reg->grade }}
-                                        @if (in_array($reg->grade, ['ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
+                                        @if (in_array($reg->grade, ['৪ থেকে ৬ বছর: গল্প বলবে', 'ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
                                             [ ক্যাটাগরী - ১ ]
                                         @else
                                             [ ক্যাটাগরী - ২ ]
@@ -124,7 +124,7 @@
                                 </td>
                                 <td class="px-4 md:px-6 py-4 text-gray-600 text-sm hidden md:table-cell">
                                     {{ $reg->grade }}
-                                    @if (in_array($reg->grade, ['ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
+                                    @if (in_array($reg->grade, ['৪ থেকে ৬ বছর: গল্প বলবে', 'ষষ্ঠ শ্রেণি', 'পঞ্চম শ্রেণি', 'চতুর্থ শ্রেণি', 'তৃতীয় শ্রেণি']))
                                         [ ক্যাটাগরী - ১ ]
                                     @else
                                         [ ক্যাটাগরী - ২ ]

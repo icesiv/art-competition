@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'শিল্প প্রতিযোগিতা ২০২৫')</title>
+    <title>@yield('title', 'মুক্তিযুদ্ধের গল্প প্রতিযোগিতা-২০২৬')</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,7 @@
                 <a href="{{ route('registration.index') }}"
                     class="flex items-center space-x-2 text-primary hover:text-secondary transition-colors">
                     <span class="text-3xl"><img height="30px" width="30px" src="assets/story-logo.jpg"></span>
-                    <span class="text-xl font-bold hidden  sm:block">এসো নিজ হাতে মুক্তিযুদ্ধের গল্প লিখি</span>
+                    <span class="text-xl font-bold hidden  sm:block">মুক্তিযুদ্ধের গল্প এসো বলি ও লিখি</span>
                     <span class="text-xl font-bold sm:hidden">Home</span>
                 </a>
 
